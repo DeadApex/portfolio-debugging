@@ -24,7 +24,7 @@ namespace ComputerWinkel.Models
         }
 
         public Muis(string merk, string model, bool isDraadloos, bool heeftRgbVerlichting, double prijs, int aantalInstellingen, int max_Dpi)
-            : base(model, merk, isDraadloos, heeftRgbVerlichting, prijs)
+            : base(merk, model, isDraadloos, heeftRgbVerlichting, prijs)
         {
             AantalInstellingen = aantalInstellingen;
             MaxDpi = max_Dpi;
@@ -32,7 +32,7 @@ namespace ComputerWinkel.Models
 
         public override string ToString()
         {
-            return $"Muis: {base.ToString()} - Aantal instellingen {AantalInstellingen} - Max DPI {MaxDpi} - Prijs {Prijs} euro";
+            return $"Muis: {base.ToString()} - Prijs {Prijs} euro - Aantal instellingen {AantalInstellingen} - Max DPI {MaxDpi}";
         }
     }
 }

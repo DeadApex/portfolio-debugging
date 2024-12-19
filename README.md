@@ -3,14 +3,71 @@
 Deze applicatie bevat de startcode voor een opdracht onder het OPO IT Challenges 1.
 
 ## Studenten
-- John Doe (r0987654)
-- Jef Doe (r0987653)
+- Kilian Moonen (r1058523)
+- Axel Dulischewski (r0626732)
 
 ## Opgeloste fouten
 Maak hier een lijst van de fouten die je opgelost hebt. Noteer bij elke fout het bestand en de regelnummer (ongeveer is goed) waar je een aanpassing hebt gedaan. 
 Bijvoorbeeld `Program.cs:20` (Het woord opgove aangepast naar opgave)
 
-0. Program.cs:20 - Het woord opgove aangepast naar opgave
+01. Program.cs:002
+        *ToonTitle* aangepast naar *ToonTitel*
+02. Program.cs:004
+        *Aankoop aankoop = null* aangepast naar *Aankoop aankoop = new Aankoop()*
+03. Program.cs:039
+        code toegevoegd: *optieMuis = KeuzeOptie("muis");*  (om uit while lus te geraken)
+04. Program.cs:079
+        code toegevoegd: *Console.Readline()* (zodat console niet afsluit op het einde)
+05. Program.cs:116
+        *ToonKeuzeTitel("processor")* aangepast naar *ToonKeuzeTitel("moederbord")*
+06. Program.cs:118
+        *FilterProcessoren* aangepast naar *FilterMoederborden*
+07. Program.cs:216
+        *softwareLijst[i + 1]* aangepast naar *softwareLijst[i]*
+08. Program.cs:231
+        *while (!int.TryParse(invoer, out keuze) || (keuze < 1 && keuze > maximum));* aangepast naar
+        *while (!int.TryParse(invoer, out keuze) || keuze < 1 || keuze > maximum);*
+
+09. Toetsenbord.cs:27
+        *base(merk, model, isDraadloos, prijs, heeftRgbverlichting)* aangepast naar 
+        *base(merk, model, isDraadloos, heeftRgbverlichting, prijs)*
+10. Toetsenbord.cs:36
+        *return $"Toetsenbord: {base.ToString()} - Layout {Layout} - Mechanisch {mechanisch}";* aangepast naar 
+        *return $"Toetsenbord: {base.ToString()} - Prijs {Prijs} euro - Layout {Layout} - Mechanisch {mechanisch}";*
+
+11. Onderdeel.cs:15 - *get {return Prijs;}* aangepast naar *get {return _prijs;}*
+
+12. Processor.cs:55 - *_merk = merk;* aangepast naar *Merk = merk;*
+13. Processor.cs:56 - *_socket = socket;* aangepast naar *Socket = socket;*
+14. Processor.cs:57 - *_aantalCores = aantalCores;* aangepast naar *AantalCores = aantalCores;*
+15. Processor.cs:58 - *_aantalThreads = aantalThreads;* aangepast naar  *AantalThreads = aantalThreads;*
+16. Processor.cs:59 - *_klokFrequentie = klokFrequentie;* aangepast naar *KlokFrequentie = klokFrequentie;*
+
+17. Geheugen.cs:23 - *set { _moduleGrootte = ModuleGrootte; }* aangepast naar *set { _moduleGrootte = value; }*
+
+18. GrafischeKaart.cs:23 - *set { value = _werkgeheugen; }* aangepast naar *set { _werkgeheugen = value; }*
+
+19. Accessoire.cs:40 - *if (value > 0)* aangepast naar *if (value < 0)* (prijs op 0 als het kleiner is dan 0, niet groter)
+
+20. Muis.cs:27
+        *base(model, merk, isDraadloos, heeftRgbVerlichting, prijs)* aangepast naar 
+        *base(merk ,model, isDraadloos, heeftRgbVerlichting, prijs)*
+21. Muis.cs:35
+        *return $"Muis: {base.ToString()} - Aantal instellingen {AantalInstellingen} - Max DPI {MaxDpi} - Prijs {Prijs} euro";* aangepast naar 
+        *return $"Muis: {base.ToString()} - Prijs {Prijs} euro - Aantal instellingen {AantalInstellingen} - Max DPI {MaxDpi}";*
+
+22. Software.cs:29 - *naam = Naam;* aangepast naar *Naam = naam;*
+
+23. Aankoop.cs:37 – code toegevoegd *Software = new List<Software>();*
+24. Aankoop.cs:59 
+        *Accessoires.ForEach(a => totalePrijs = a.Prijs);* aangepast naar
+        *Accessoires.ForEach(a => totalePrijs += a.Prijs);*
+25. Aankoop.cs:60 
+        *Software.ForEach(s => totalePrijs = s.Prijs);* aangepast naar 
+        *Software.ForEach(s => totalePrijs += s.Prijs);*
+
+26. FileOperations.cs:138 – code verwijdert: *accessoireGegevens = reader.ReadLine().Split(';');* (split gebeurt in 137)
+27. FileOperations.cs:154 – code verwijdert: *string watDoetDitHier = accessoireGegevens[8];*
 
 
 ## Screenshots
